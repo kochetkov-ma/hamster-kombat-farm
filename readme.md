@@ -65,3 +65,7 @@ Watch the [Telegram channel]((https://t.me/hamster_kombat_farm_bot_free)) and `Y
 - I don't have resource for marketing, process payments and deal with user issues
 
 But it woks and I support / fix / update it
+
+---
+
+More from the author: [BrewPage](https://brewpage.app) — free instant hosting for HTML, Markdown and files · [Yasna](https://yasna.bot) — personal AI assistant for work and family in Telegram and MAX
